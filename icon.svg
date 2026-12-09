@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Orbit</title>
+  <rect width="64" height="64" rx="16" fill="#102b2a"/>
+  <g transform="translate(8 8)" fill="none" stroke="#dfff68" stroke-width="4.5">
+    <circle cx="24" cy="24" r="18" stroke-dasharray="82 31" transform="rotate(-32 24 24)"/>
+    <ellipse cx="24" cy="24" rx="13.5" ry="5.5" stroke-width="3.5" transform="rotate(-32 24 24)"/>
+  </g>
+  <circle cx="32" cy="32" r="4.5" fill="#dfff68"/>
+  <circle cx="48" cy="23" r="4.5" fill="#dfff68"/>
+</svg>
