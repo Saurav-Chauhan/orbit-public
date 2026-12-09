@@ -6,7 +6,7 @@
   <main>
     <section class="hero"><div><p class="eyebrow">Orbit Node</p><h1>Install once.<br><em>Stay connected.</em></h1><p class="hero-copy">Download a release, verify it, install it and use the one-time code issued for your machine.</p><div class="actions"><a class="button button-primary" href="#windows">Windows</a><a class="button" href="#linux">Linux</a></div></div><aside class="hero-note"><strong>Before you begin</strong>Ask the Orbit owner for the correct package and a one-time enrollment code. Each code is for one machine and one approved setup.</aside></section>
     <section class="section" id="windows"><div class="section-heading"><h2>Windows</h2><p>Use PowerShell and replace the placeholders with the values in your release and enrollment message.</p></div><div class="content-grid"><div>
-      <pre>powershell -File .\verify-orbit-node-release.ps1 -Artifact .\orbit-node-&lt;version&gt;.msi -ChecksumFile .\MSI.sha256 -AllowOrbitTestCertificate -TrustedPublisherCertificate .\orbit-code-signing-test.cer
+      <pre>powershell -File .\verify-orbit-node-release.ps1 -Artifact .\orbit-node-&lt;version&gt;.msi -ChecksumFile .\MSI.sha256 -AllowOrbitTestCertificate -AllowPrivateTestArtifact -TrustedPublisherCertificate .\orbit-code-signing-test.cer
 
 msiexec /i .\orbit-node-&lt;version&gt;.msi /passive
 
