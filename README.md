@@ -14,6 +14,9 @@ product implementation.
 
 The site is deployed with GitHub Pages through `.github/workflows/pages.yml`.
 
+Visit the public site at https://saurav-chauhan.github.io/orbit-public/ and the working Orbit portal at
+https://orbit-huddle.sauravch1.workers.dev/.
+
 ## Release files
 
 Download release files only from links published on Orbit's website. Before installation, verify the published

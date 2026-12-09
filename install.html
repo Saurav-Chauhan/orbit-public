@@ -24,7 +24,17 @@ orbit-node bootstrap --hub https://orbit-huddle.sauravch1.workers.dev --code &lt
 
 orbit-node doctor
 sudo systemctl restart orbit-node</pre></div><aside><div class="fact"><strong>No inbound port</strong>Orbit Node starts connections to Orbit. You do not need to open a public port on the machine.</div></aside></div></section>
+    <section class="section"><div class="section-heading"><h2>Other package formats</h2><p>Choose the format that fits the machine. Every format still uses one-time enrollment and the same private Orbit workspace.</p></div><div class="grid">
+      <article class="card"><span>Standalone binary</span><h3>Portable install</h3><p>Use the Windows EXE or Linux binary where a managed system package is not appropriate.</p></article>
+      <article class="card"><span>Python</span><h3>Wheel or source package</h3><p>Install on a managed Python 3.12 environment. Best for controlled developer or automation hosts.</p></article>
+      <article class="card"><span>VS Code</span><h3>Model extension</h3><p>Install the verified VSIX only when this machine is approved to provide local model or session access.</p></article>
+    </div></section>
+    <section class="section"><div class="section-heading"><h2>Docker and Jenkins</h2><p>These run through a Node after Orbit Node is installed. They are selected capabilities, not alternate Orbit installers.</p></div><div class="content-grid"><ol class="steps">
+      <li><h3>Enroll the machine</h3><p>Use an observer, pipeline or other approved role.</p></li>
+      <li><h3>Approve exact capabilities</h3><p>Select named Docker images or Jenkins jobs, limits and review requirements.</p></li>
+      <li><h3>Run a harmless first task</h3><p>Confirm status and records before using production work.</p></li>
+    </ol><aside><div class="fact"><strong>Container capability</strong>Docker jobs use approved images and bounded commands. A package for running Orbit Node itself as a container will be announced when published.</div></aside></div></section>
     <section class="section"><div class="banner"><div><h2>Installed successfully?</h2><p>Confirm the machine and send its first safe status check.</p></div><a class="button button-accent" href="use.html">Use Orbit →</a></div></section>
   </main>
-  <footer class="footer"><span>Orbit · public user guide</span><a href="help.html">Need help? ↗</a></footer>
+  <footer class="footer"><span>Orbit · public user guide</span><span><a href="https://github.com/Saurav-Chauhan/orbit-public" target="_blank" rel="noopener">GitHub ↗</a> · <a href="https://orbit-huddle.sauravch1.workers.dev/" target="_blank" rel="noopener">Orbit portal ↗</a> · <a href="help.html">Help ↗</a></span></footer>
 </div></body></html>
