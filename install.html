@@ -2,25 +2,25 @@
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Install and verify Orbit Node on Windows or Linux."><title>Install Orbit Node</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"></head>
 <body><div class="shell">
-  <header class="nav"><a class="brand" href="index.html"><img src="icon.svg" alt=""><span>Orbit</span></a><nav class="nav-links" aria-label="Orbit navigation"><a href="install.html" aria-current="page">Install</a><a href="use.html">Use Orbit</a><a href="help.html">Help</a><a class="primary" href="https://orbit-huddle.sauravch1.workers.dev/resources">Open Orbit</a></nav></header>
+  <header class="nav"><a class="brand" href="index.html"><img src="icon.svg" alt=""><span>Orbit</span></a><nav class="nav-links" aria-label="Orbit navigation"><a href="install.html" aria-current="page">Install</a><a href="manual.html">Manual</a><a href="use.html">Use Orbit</a><a href="help.html">Help</a><a class="primary" href="https://orbit-huddle.sauravch1.workers.dev/resources">Open Orbit</a></nav></header>
   <main>
-    <section class="hero"><div><p class="eyebrow">Orbit Node</p><h1>Install once.<br><em>Stay connected.</em></h1><p class="hero-copy">Download a release, verify it, install it and use the one-time code issued for your machine.</p><div class="actions"><a class="button button-primary" href="#windows">Windows</a><a class="button" href="#linux">Linux</a></div></div><aside class="hero-note"><strong>Before you begin</strong>Ask the Orbit owner for the correct package and a one-time enrollment code. Each code is for one machine and one approved setup.</aside></section>
+    <section class="hero"><div><p class="eyebrow">Current test package · 0.1.0</p><h1>Install once.<br><em>Stay connected.</em></h1><p class="hero-copy">Download Orbit Node 0.1.0, run one verification command, install it and enter the one-time code issued for your machine.</p><div class="actions"><a class="button button-primary" href="https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.1.0-test">Download 0.1.0</a><a class="button" href="#windows">Windows steps</a></div></div><aside class="hero-note"><strong>One code, one machine</strong>The package is shared. The private enrollment code lasts briefly and applies only the role approved for this machine.</aside></section>
     <section class="section" id="windows"><div class="section-heading"><h2>Windows</h2><p>Use PowerShell and replace the placeholders with the values in your release and enrollment message.</p></div><div class="content-grid"><div>
-      <pre>powershell -File .\verify-orbit-node-release.ps1 -Artifact .\orbit-node-&lt;version&gt;.msi -ChecksumFile .\MSI.sha256 -AllowOrbitTestCertificate -AllowPrivateTestArtifact -TrustedPublisherCertificate .\orbit-code-signing-test.cer
+      <pre>powershell -File .\verify-orbit-node-release.ps1 -Artifact .\orbit-node-0.1.0.msi -ChecksumFile .\MSI.sha256 -AllowOrbitTestCertificate -AllowOrbitTestArtifact -TrustedPublisherCertificate .\orbit-code-signing-test.cer
 
-msiexec /i .\orbit-node-&lt;version&gt;.msi /passive
+msiexec /i .\orbit-node-0.1.0.msi /passive
 
-orbit-node bootstrap --hub https://orbit-huddle.sauravch1.workers.dev --code &lt;one-time-code&gt; --node-id &lt;machine-name&gt; --role observer --cap node.metrics
+orbit-node bootstrap --hub https://orbit-huddle.sauravch1.workers.dev --code &lt;code-from-owner&gt; --node-id my-laptop-test --role observer --cap node.metrics
 
 orbit-node doctor
 Start-Service OrbitNode</pre>
       </div><aside><div class="fact"><strong>Small first step</strong>Start with the observer role and <code>node.metrics</code>. Add Docker, Jenkins, VS Code or model access later.</div><div class="notice">Current test packages are signed with Orbit's pinned test certificate. They are suitable for approved test machines; public production packages will use a publicly trusted publisher.</div></aside></div>
     </section>
-    <section class="section" id="linux"><div class="section-heading"><h2>Linux</h2><p>Choose the package for your distribution. The service reconnects after a restart.</p></div><div class="content-grid"><div><pre>sudo apt install ./orbit-node_&lt;version&gt;_amd64.deb
+    <section class="section" id="linux"><div class="section-heading"><h2>Linux</h2><p>Choose the package for your distribution. The service reconnects after a restart.</p></div><div class="content-grid"><div><pre>sudo apt install ./orbit-node_0.1.0-1_amd64.deb
 # or
-sudo dnf install ./orbit-node-&lt;version&gt;.x86_64.rpm
+sudo dnf install ./orbit-node-0.1.0-1.x86_64.rpm
 
-orbit-node bootstrap --hub https://orbit-huddle.sauravch1.workers.dev --code &lt;one-time-code&gt; --node-id &lt;machine-name&gt; --role observer --cap node.metrics
+orbit-node bootstrap --hub https://orbit-huddle.sauravch1.workers.dev --code &lt;code-from-owner&gt; --node-id my-server-test --role observer --cap node.metrics
 
 orbit-node doctor
 sudo systemctl restart orbit-node</pre></div><aside><div class="fact"><strong>No inbound port</strong>Orbit Node starts connections to Orbit. You do not need to open a public port on the machine.</div></aside></div></section>
@@ -34,6 +34,11 @@ sudo systemctl restart orbit-node</pre></div><aside><div class="fact"><strong>No
       <li><h3>Approve exact capabilities</h3><p>Select named Docker images or Jenkins jobs, limits and review requirements.</p></li>
       <li><h3>Run a harmless first task</h3><p>Confirm status and records before using production work.</p></li>
     </ol><aside><div class="fact"><strong>Container capability</strong>Docker jobs use approved images and bounded commands. A package for running Orbit Node itself as a container will be announced when published.</div></aside></div></section>
+    <section class="section"><div class="section-heading"><h2>What Orbit can do today</h2><p>The first release starts with safe visibility and approved tool jobs. More machine-management capabilities must be added explicitly.</p></div><div class="grid">
+      <article class="card"><span>Available</span><h3>Machine status</h3><p>Hostname, OS, architecture, disk total/used/free, configured models and Docker availability.</p></article>
+      <article class="card"><span>Available with approval</span><h3>Tool jobs</h3><p>Reviewed VS Code/model, Docker and Jenkins capabilities.</p></article>
+      <article class="card"><span>Not installed yet</span><h3>Files, cleanup and RAM</h3><p>File search, large-file reports, process/RAM diagnosis and cleanup are planned as separate bounded capabilities.</p></article>
+    </div><div class="notice">Orbit does not offer a generic shell. This prevents a request for “clean my machine” from becoming an unrestricted filesystem or process command.</div></section>
     <section class="section"><div class="banner"><div><h2>Installed successfully?</h2><p>Confirm the machine and send its first safe status check.</p></div><a class="button button-accent" href="use.html">Use Orbit →</a></div></section>
   </main>
   <footer class="footer"><span>Orbit · public user guide</span><span><a href="https://github.com/Saurav-Chauhan/orbit-public" target="_blank" rel="noopener">GitHub ↗</a> · <a href="https://orbit-huddle.sauravch1.workers.dev/" target="_blank" rel="noopener">Orbit portal ↗</a> · <a href="help.html">Help ↗</a></span></footer>

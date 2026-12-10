@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Orbit user manual: connect, ask, understand results and manage a machine."><title>Orbit User Manual</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"></head>
+<body><div class="shell">
+  <header class="nav"><a class="brand" href="index.html"><img src="icon.svg" alt=""><span>Orbit</span></a><nav class="nav-links" aria-label="Orbit navigation"><a href="install.html">Install</a><a href="manual.html" aria-current="page">Manual</a><a href="use.html">Use Orbit</a><a href="help.html">Help</a><a class="primary" href="https://orbit-huddle.sauravch1.workers.dev/resources">Open Orbit</a></nav></header>
+  <main>
+    <section class="hero"><div><p class="eyebrow">Orbit user manual</p><h1>Start simply.<br><em>Add as you go.</em></h1><p class="hero-copy">This guide grows by chapter. Each chapter explains what a user can ask, what Orbit will return and what approval is needed.</p><div class="actions"><a class="button button-primary" href="#chapters">Browse chapters</a><a class="button" href="install.html">Install Orbit 0.1.0</a></div></div><aside class="hero-note"><strong>Current release</strong>Orbit Node 0.1.0 supports safe machine visibility and selected reviewed tool jobs.</aside></section>
+    <section class="section" id="chapters"><div class="section-heading"><h2>Manual chapters</h2><p>Use these in order, or open the chapter for the task you are doing.</p></div><div class="grid">
+      <article class="card"><span>Chapter 1</span><h3>Connect a machine</h3><p>Install 0.1.0, enter its one-time code and confirm the Node in Orbit.</p></article>
+      <article class="card"><span>Chapter 2</span><h3>Check machine status</h3><p>Ask for a fresh snapshot of OS, disk capacity, free space, configured models and Docker availability.</p></article>
+      <article class="card"><span>Chapter 3</span><h3>Use approved tools</h3><p>Add VS Code, Docker or Jenkins only to machines approved for that exact work.</p></article>
+    </div></section>
+    <section class="section"><div class="section-heading"><h2>Chapter 1 · Connect a machine</h2><p>One machine receives one private Node identity and its own approved role.</p></div><ol class="steps">
+      <li><h3>Install</h3><p>Download Orbit Node 0.1.0 and verify the package with the files supplied beside it.</p></li>
+      <li><h3>Connect</h3><p>Use the one-time code issued by the Orbit owner. Start with a unique machine name and observer role.</p></li>
+      <li><h3>Confirm</h3><p>Open Remote Resources. The machine should show a recent heartbeat and version 0.1.0.</p></li>
+    </ol></section>
+    <section class="section"><div class="section-heading"><h2>Chapter 2 · Check machine status</h2><p>These checks are available now and do not modify the machine.</p></div><div class="grid">
+      <article class="card"><span>Ask</span><h3>Is this machine online?</h3><p>Orbit returns the last successful connection time and current Node state.</p></article>
+      <article class="card"><span>Ask</span><h3>How much disk is available?</h3><p>Orbit returns total, used and free space for the drive backing the Node data folder.</p></article>
+      <article class="card"><span>Ask</span><h3>What tools are available?</h3><p>Orbit can report configured models and whether Docker is available.</p></article>
+    </div></section>
+    <section class="section"><div class="section-heading"><h2>Chapter 3 · Use approved tools</h2><p>Each machine receives only the capabilities it needs.</p></div><div class="faq">
+      <details><summary>Can I use VS Code models?</summary><p>Yes, after the signed VSIX and VS Code model capability are approved for that Node.</p></details>
+      <details><summary>Can I run a Docker or Jenkins job?</summary><p>Yes, when the exact image or job profile is reviewed and assigned to the Node. Orbit still asks for required approval.</p></details>
+      <details><summary>Can Orbit search files or clean disk space?</summary><p>Not in 0.1.0. File search, large-file reports, RAM/process diagnosis and cleanup are planned as narrow capabilities. They will be documented here when released.</p></details>
+      <details><summary>Can Orbit run any command I type?</summary><p>No. Orbit does not provide a generic system shell. Supported actions must be named and approved.</p></details>
+    </div></section>
+    <section class="section"><div class="banner"><div><h2>The manual grows with Orbit.</h2><p>New capabilities appear as new chapters with examples and limits.</p></div><a class="button button-accent" href="help.html">Help and recovery →</a></div></section>
+  </main>
+  <footer class="footer"><span>Orbit · user manual</span><span><a href="https://github.com/Saurav-Chauhan/orbit-public" target="_blank" rel="noopener">GitHub ↗</a> · <a href="https://orbit-huddle.sauravch1.workers.dev/" target="_blank" rel="noopener">Orbit portal ↗</a></span></footer>
+</div></body></html>

@@ -9,6 +9,7 @@ product implementation.
 
 - `index.html` — product introduction
 - `install.html` — download, verify and install
+- `manual.html` — chapter-based product manual
 - `use.html` — connect and use a machine
 - `help.html` — update, remove and troubleshoot
 
@@ -21,6 +22,12 @@ https://orbit-huddle.sauravch1.workers.dev/.
 
 Download release files only from links published on Orbit's website. Before installation, verify the published
 checksum and signature. The private key for package signing is never stored in this repository.
+
+## Manual policy
+
+Add new user capabilities as manual chapters. Describe supported outcomes, required approval, limitations and
+recovery. Do not publish internal paths, service topology, private contracts, signing keys, source layout or operator
+credentials here. Keep those details in the private operator manual.
 
 ## Brand assets
 
