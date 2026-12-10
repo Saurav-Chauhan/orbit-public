@@ -23,6 +23,9 @@ https://orbit-huddle.sauravch1.workers.dev/.
 Download release files only from links published on Orbit's website. Before installation, verify the published
 checksum and signature. The private key for package signing is never stored in this repository.
 
+Windows users should prefer `orbit-node-0.1.0-windows-test.zip`. It contains the MSI, verifier, public test
+certificate, checksum and one setup helper.
+
 ## Manual policy
 
 Add new user capabilities as manual chapters. Describe supported outcomes, required approval, limitations and
