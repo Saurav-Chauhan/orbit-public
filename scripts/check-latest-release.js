@@ -29,6 +29,14 @@ const request = https.request(
       if (!release.assets.some((asset) => asset.name === `orbit_node-${version}-py3-none-any.whl`)) {
         throw new Error(`Latest release ${release.tag_name} has no portable wheel.`);
       }
+      if (!release.assets.some((asset) => asset.name === "orbit-portable.exe")) {
+        throw new Error(`Latest release ${release.tag_name} has no Windows portable executable.`);
+      }
+      if (manifest.portable !== release.assets.find(
+        (asset) => asset.name === "orbit-portable.exe"
+      ).browser_download_url) {
+        throw new Error(`latest.json has the wrong portable executable for ${release.tag_name}.`);
+      }
       console.log(`install page matches ${release.tag_name}`);
     });
   },
