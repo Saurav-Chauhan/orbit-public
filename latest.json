@@ -1,0 +1,8 @@
+{
+  "version": "0.1.13",
+  "tag": "v0.1.13-test",
+  "published_at": "2026-12-12T12:16:34Z",
+  "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.1.13-test/orbit_node-0.1.13-py3-none-any.whl",
+  "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.1.13-test",
+  "portable_command": "python -m orbit_portable_launcher --upgrade"
+}
