@@ -1,9 +1,9 @@
 {
-  "version": "0.1.21",
-  "tag": "v0.1.21-test",
-  "published_at": "2026-12-12T16:23:08Z",
-  "portable": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.1.21-test/orbit-portable.exe",
-  "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.1.21-test/orbit_node-0.1.21-py3-none-any.whl",
-  "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.1.21-test",
+  "version": "0.1.23",
+  "tag": "v0.1.23-test",
+  "published_at": "2026-12-12T16:42:02Z",
+  "portable": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.1.23-test/orbit-portable.exe",
+  "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.1.23-test/orbit_node-0.1.23-py3-none-any.whl",
+  "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.1.23-test",
   "portable_command": "python -m orbit_portable_launcher --upgrade"
 }
