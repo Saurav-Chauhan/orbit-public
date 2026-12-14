@@ -1,13 +1,13 @@
 {
-    "portable": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.19-test/orbit-portable.exe",
+    "version": "0.6.20",
+    "portable_sha256": "9689190acf6ff646a1cd9fe4af8d9930a0326b33907dbbc9eb09245a003b10b7",
+    "tag": "v0.6.20-test",
+    "published_at": "2026-12-14T14:34:07Z",
+    "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.6.20-test",
     "portable_command": "python -m orbit_portable_launcher --upgrade",
-    "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.6.19-test",
-    "portable_sha256": "c945c837022629ce52a5b4b844a81db9970e517130eccc20d1b64a6b3c6b722b",
-    "wheel_sha256": "1c0dbd17a3ce782cde0d8b3070554c9b6d0d6ff696d428a56834d5da1ac927af",
-    "version": "0.6.19",
-    "published_at": "2026-12-14T13:56:01Z",
-    "tag": "v0.6.19-test",
-    "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.19-test/orbit_node-0.6.19-py3-none-any.whl",
-    "manifest_signature": "cmSuMmL5VqRM01slPv70pT48ubWTcqsIKOumuh9VcdCmBMussn6b1hcCkLAEBgBEvYrPkIa/m0IlZTdIVnDDLy4Cfn8Xufn7vozA9iireWKEhDM0TqbkNIMyLzdFbJj02T1gie4efwIQn1TcUWigvIVGMH+3GsRzGXYQH6klYdMJJkGeLRVncWMMkPQI30TfOSYPQxvl9+EulMaaXJP0ND09H6KGxzNrkWsBxAc64viQ0D7o8S4zpfYCAjV/HrnsnlyE/qzPokUNdJAq+or9p4V96tMHsvk9oLY8DYXrm/jQkeQCISBJT6ql7WJN4L11TVLY7ycwn2Pu0SGhHMeTKSPLVoyO3MTVyOSeNC16g1qfemh1cf/qfzUHQ6wWyBVPbFW/8rWtdzRXJ1ZFcmbgVMRfY76y+LYakMR+62zqZvxMsynjWiTZILNNGQwGp7yWdi4MBm5TtWEauUZPN3g8l62Nwzh2r31gbskO2lD1Pze37KYcSP5QkxznERSs9d/K",
+    "portable": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.20-test/orbit-portable.exe",
+    "wheel_sha256": "41ada132411c6db9e7b8b0163821207f4886b42117c0272d2dc2d9bd7aee0f2b",
+    "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.20-test/orbit_node-0.6.20-py3-none-any.whl",
+    "manifest_signature": "J2j0q1I3L7Esf1mC4pBxi5bLI/VDEviRFoPtsp2f95F4nmiU3uRtuWEEaoZ+OBgVrvSQbez2fkGOVEHFD5uqKEg254ru1wg1R5+SOYQrfT+fHT2X6LAzUBkT1c7AvvhGv6I1rUfHgbm65kAP2y4le+kNfkDJ3Q4/y1yvWGZRW/5reiZYU6wqAtiMT/tmakdJLeYYtFsGrCrrHvtJAimrcWSGsBkdr6Pq+OIBq0jvwjSe8nQudTVyvsnKd2EUiIlUKVFoBSDb+GQvWbW40Lo3AAVwgOvKsQnE6cAq1yWJtuu7MtWWCgETghb6tVTl218zRRio+By8sBllFUdRBwq1CDVu8OU7N+QGDu169lyesFPk/pdpvZRvP8WvH+aWsOIBM5IwvWzHzSQhU7Bh+7tS7mvzo5AUnujFRDbvnZg1qGYW6YIobY2cyeweNwY1Vobj96HDbNUDJeRC/oRIUlAAZFjfHiXHx2h0EYmPpriyry8uCZbzxQjW7LXGC7GKB3VL",
     "manifest_signature_algorithm": "rsa-sha256-pkcs1v15-v1"
 }
