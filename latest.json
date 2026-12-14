@@ -1,10 +1,13 @@
 {
-    "release":  "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.6.18",
-    "version":  "0.6.18",
-    "wheel":  "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.18/orbit_node-0.6.18-py3-none-any.whl",
-    "published_at":  "2026-12-13T14:28:12Z",
-    "portable_sha256":  "6f54a5070e557c302a86ae57d888caf34ec6e5d90da0a9ad4b6de2c2e60c5be1",
-    "portable":  "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.18/orbit-portable.exe",
-    "portable_command":  "python -m orbit_portable_launcher --upgrade",
-    "tag":  "v0.6.18"
+    "portable": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.19-test/orbit-portable.exe",
+    "portable_command": "python -m orbit_portable_launcher --upgrade",
+    "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.6.19-test",
+    "portable_sha256": "c945c837022629ce52a5b4b844a81db9970e517130eccc20d1b64a6b3c6b722b",
+    "wheel_sha256": "1c0dbd17a3ce782cde0d8b3070554c9b6d0d6ff696d428a56834d5da1ac927af",
+    "version": "0.6.19",
+    "published_at": "2026-12-14T13:56:01Z",
+    "tag": "v0.6.19-test",
+    "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.19-test/orbit_node-0.6.19-py3-none-any.whl",
+    "manifest_signature": "cmSuMmL5VqRM01slPv70pT48ubWTcqsIKOumuh9VcdCmBMussn6b1hcCkLAEBgBEvYrPkIa/m0IlZTdIVnDDLy4Cfn8Xufn7vozA9iireWKEhDM0TqbkNIMyLzdFbJj02T1gie4efwIQn1TcUWigvIVGMH+3GsRzGXYQH6klYdMJJkGeLRVncWMMkPQI30TfOSYPQxvl9+EulMaaXJP0ND09H6KGxzNrkWsBxAc64viQ0D7o8S4zpfYCAjV/HrnsnlyE/qzPokUNdJAq+or9p4V96tMHsvk9oLY8DYXrm/jQkeQCISBJT6ql7WJN4L11TVLY7ycwn2Pu0SGhHMeTKSPLVoyO3MTVyOSeNC16g1qfemh1cf/qfzUHQ6wWyBVPbFW/8rWtdzRXJ1ZFcmbgVMRfY76y+LYakMR+62zqZvxMsynjWiTZILNNGQwGp7yWdi4MBm5TtWEauUZPN3g8l62Nwzh2r31gbskO2lD1Pze37KYcSP5QkxznERSs9d/K",
+    "manifest_signature_algorithm": "rsa-sha256-pkcs1v15-v1"
 }
