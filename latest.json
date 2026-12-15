@@ -1,16 +1,16 @@
 {
-    "portable_sha256": "1c53c54447f8f633982de09c24cf3bb9ac4b182fa6b76cf9c12dc97944ba5999",
+    "portable_sha256": "c403f6db7e3b0445e803093e0fffccb5d8926b1aa1ade123e5bd7524c97a629d",
     "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.31-test/orbit_node-0.6.31-py3-none-any.whl",
     "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.6.31-test",
     "version": "0.6.31",
-    "wheel_sha256": "f5d1c30f367ed915964947ff306a60cf7d27780135d21b3078110a76687bfc5c",
+    "wheel_sha256": "5350b8646d85e3d7e7819ba54ce71e8c6e19a131f2e799057ec6198bbfba25fe",
     "apk": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.31-test/orbit-android-0.6.31.apk",
     "portable_command": "python -m orbit_portable_launcher --upgrade",
-    "published_at": "2026-12-15T14:04:17Z",
+    "published_at": "2026-12-15T14:21:32Z",
     "tag": "v0.6.31-test",
     "portable": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.31-test/orbit-portable.exe",
-    "apk_sha256": "6cf29e5e83cdef408dc57a33c2f6ac59e8f86fdb1b3c055f44a5e81635e9f77e",
+    "apk_sha256": "dcefb0e3437e9996247408445ebd34a4f23f098acdfbf1d62b5407503b0b8068",
     "apk_version": "0.6.31",
-    "manifest_signature": "3b4PQOCecg7YGgw7aE0lFnAz9D925aRA+9GajfrS5KrJrymduyy0z2+ltuaRHfugvCs80m+aYhwKGu5Hhdopkjo6oPln6rKDBU21Jua7wd0vvUSYmKm5KR+faxcl3B3axw/anU/SuHEwJM3sBD069Ipxwmz2fVdM2Li9lEXkSEA9idJjmSX6ogslrXoofUoPDCEd9Goh9OfNJb1LeV6Xk7Ah5FlzVvvBOCG8z2eJKRKtgSKziS36X5/8JV18KrigGsekK5VBIf8B4je8ixm1MaqOCmANl6UnLse5uk+DgqWH1uSaWe8+Ie/AdUiuhpHmL7+e1I07GOCzykSJHjq+bjccbQ19LegrySQqV+ktD3lToPa9i3daadInbXqh1hp+pED56MFU4M9rrnJ1/yICSRxk6vywGl69e/snAvVBqxz10tBVNAN6IDH72z3AsWoHz7BhGJiyNdEZjMUg5oggQ+jgzT6hmDz+fUNBvFrcw6B9kPxt0eVkiZeLIaRN9zcy",
+    "manifest_signature": "t6RMzgESc7zmxzuCgVcQvBUTMsCbjbBdH53rtMthr/Ql6+0JhvZTJ4TAKzemBrcIJc+CRDpDKWEqawWnooblcZAp6Hv0Dn0vRxfBQwnk9gNTQsxup+9xDjgogCjhP8ugrs7xjAeFqwGrOB/C02ReKYLBWSnYsD6pee1a+5DCQZBKclTTCFBPeMBmQmv6Yk88FeIRqLWxhYyHnwya4a3zag66LrOC3NXY0uVn00pzqxOFHOnlwzGlEXiHzKLfH5IOCdB9kGHjHIb88VsEmVORnZT00IXRHLzASsQoIPS2Bh+X3kUm8VN0+eKB0/Opnvg3lGqMQEDPZmFwK3an5vZgPFa8+GILQQi+vuHy52zet6SpVDFoz4nFespQ5Eua6n9cscUreFPo5A7XyqN5kc5opS/J1bwu1DjmQ3Jb60ob2UTWledA1jta2bfVpZiukB6asWrrxozw80SS7wQ6XRWKyikfGq3OdycXpaAtrcH5e/aBOxQKlGVImnx1ns6tnWMh",
     "manifest_signature_algorithm": "rsa-sha256-pkcs1v15-v1"
 }
