@@ -1,11 +1,11 @@
 {
-    "version": "0.6.67",
-    "tag": "v0.6.67-test",
-    "published_at": "2026-12-18T15:01:23Z",
-    "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.6.67-test",
-    "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.67-test/orbit_node-0.6.67-py3-none-any.whl",
-    "wheel_sha256": "c441feed344991cd9240bce61beb56545d3ca7060fcbd92201ab93b4101a8a33",
+    "version": "0.6.68",
+    "tag": "v0.6.68-test",
+    "published_at": "2026-12-18T15:14:46Z",
+    "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.6.68-test",
+    "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.68-test/orbit_node-0.6.68-py3-none-any.whl",
+    "wheel_sha256": "a719d22bb30269936f50d37286040eab2b3f63ba08aeddaaf51effbd44a3fe3b",
     "portable_command": "python -m orbit_portable_launcher",
-    "manifest_signature": "4UfzJeLPoPbin3il94FS9LUIWFtwnr0Bb+e2Xcg6sRtUKOW13B7tMgiHrJAPId1ob26PUFhJexQDh8G2Jc488vUFjESpWvmtD0NmE88yP/k/D/YdCt7sOmhx2fPp4mDGGgREfAjDh3XoTYR2CD41WxA+b20nJo+DVxSikk6NihGT6zec/fXs7+Ms2QOwc+SYhuvr/PCVNS5Alh+Q5C2SDnb1Skwbq6VDbX79JtHVTlk3QEZmng5YAfKgk3deI0X8ZIXyu49LzbkM2jCaSpZFdBz12YH1NZU1e4z5n4J8BTmOlGFdruv1HaFiTSNS6QAq0XpBjSQy+prRA4exJ4hBdKORfCFmoOtkGS+IJMiNKXxU7Pw2p41Dz+RXXx7DyS31e5+kWPgr8X2zZ1sHyhvCkJ0J+mGdQdIxdNRfGMuMWi8fJ4ePBdi1B6BYyLEVB8gktamk2KTtAgBGeSVLjdgasP8Z9+QraP+JccVjafrRASZAWopfgGmesM6qGKuuBzt1",
+    "manifest_signature": "JRguylgPcaHkNS+WXRFcAvwc9TAGHPPXJKJImRC6P4mwKZqnEYQaSppXS4CPk7Jtp9gOoqNnSfIX3IvKWIDXPqPwLTFPgszGCBm+dM7eoykT3AeDU5mzT//wcIiqCejML1kMKE/oYzyzWGJb13if3X+yA/zSa8gXwbyGYUTdFh1PTRvzFR7/YX33hGK6ZHC0/MPvevG1n6W7NRRbYFphxibaZ33Bx6/ehDr2VjnY/0a67+JKdZp8zJTovJ6Glmh+mzfTMCPDDdHhcsAg97oPlT3NnZBI9Au6cTNqxNtB8Gka8T/ViCg4orqGTHnBnuPD6QiItVJ0cSVdPcR8eGJHLgbUiSQXjw7Vb4tmkNpcjtZ5gUOb1fiXDpnqhnc/ueR0JqyESF3x7xkXWHbVmOCMxFByNn7+1jv6pXPjH+cEglwXfviLhkCYTUb2wYlRQ/h6blShPzt5PQ9PO7TPRJi4Z50T7QwjoJDvbp8imLPuM28hZfxNG+97m3B05V/qvyea",
     "manifest_signature_algorithm": "rsa-sha256-pkcs1v15-v1"
 }
