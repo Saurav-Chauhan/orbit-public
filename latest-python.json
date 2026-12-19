@@ -1,11 +1,11 @@
 {
-    "version": "0.6.75",
-    "tag": "v0.6.75-test",
-    "published_at": "2026-12-19T03:55:57Z",
-    "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.6.75-test",
-    "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.75-test/orbit_node-0.6.75-py3-none-any.whl",
-    "wheel_sha256": "24e2e9409429af1452067e6387617a7ee851d3cba93b347beb20abe70bc98194",
-    "portable_command": "python -m orbit_portable_launcher",
-    "manifest_signature": "FhOEnG6ZpTB/P3LO+7KtSYa7XxYht56aUKNBYIsTPK91iefzolSM9r/9yasA3SbhRIkVrT8e3f8Px8EnWyrvXe4cX+cPWXQ/9g2k5hzHxjKezONO4bD1IPoEjrAMdc5BX4ndgCnmsF0Ac5FzSUt+yMdVLBvmOGjkGXN5VcGaPofdGVvmV6LUL2aVuAYYI1YSg+uWTxxcKjUV2EjoVYBCoUis2uaXZ8rT14VLh3BcGpTzoTREuYrpsfFY0rZcEJ/BM+qob7OhLt4C36nGzYH18nGDyYpIZKKEe7wu5X/UpZmWDuEvanryShMRaEdhSQTPlTrnkTpL8fOPDDLfhpJD7E8lHMHO0+ZlcA9lpADuIPoFwW+uXbS4BNNjwoCLxk6F7f3E3f/TkyV01VZ93fFVYdXV7C1NKuWzoIKvsN0a0egFDPuZ9XVS4gynbm5231orvEXSjcPykd+wsX8hF7yw0WQP5/lZHVt5yhy/QnpgqgTMt4p4IDiimEAKRLySx4Hs",
+    "version": "0.6.76",
+    "tag": "v0.6.76-test",
+    "published_at": "2026-12-19T04:02:14Z",
+    "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.6.76-test",
+    "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.76-test/orbit_node-0.6.76-py3-none-any.whl",
+    "wheel_sha256": "7162e97210c0c461c239a954f49e330dd7e7d35b196a8a491a321b307600f749",
+    "portable_command": "python -m orbit_portable_launcher --upgrade",
+    "manifest_signature": "oTcbBnTeQQatns2K8PM6tUD8YoBzcKcmPDXBssonUaAH8CS3GRVZJSd0gDd7WNfcMVK/816cmCRUhmdNzgwloUrIcFcbyKjcauAAUrDWn6uAZ3j+0oqlWzduoVSYhPQaCpa7EFhN5sz9p+mOTv2Rl12LWpJ2QW3SmkFuh9i3uWvaW0pqzOHPAEEmuOo9+/F27O3jGdvxzJC6E9GzuQHwpRUuVAbY2Ug6J9oLSJSEtX4jiGyFY5EdwDNT+d/MJVH+7rlqM9MqDgNfK+2YZy3Q9UpaorqTJ3LyD5Oc78J91UFL0eyXrhmVpbAu3ytdEazyLNBdpEgoB29RMkG/tatzqbl/+it1adQvlv87jq01gNnK/0Bw2IKNK4otS2mRnBnP9x7sVebgbFguy978SaciibjnpZkOx36hnqvBerlWw44Z9mWT6yOjV5E/Sfb71Q2WgTXw4h37k82pc8IeCFi8kCpmENoU9KR6L4N1I5n0VbF5GYT9m2ptE5/4ANFIyzZc",
     "manifest_signature_algorithm": "rsa-sha256-pkcs1v15-v1"
 }
