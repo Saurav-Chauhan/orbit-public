@@ -1,11 +1,11 @@
 {
-    "version": "0.6.99",
-    "tag": "v0.6.99-test",
-    "published_at": "2026-12-19T16:12:30Z",
-    "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.6.99-test",
-    "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.6.99-test/orbit_node-0.6.99-py3-none-any.whl",
-    "wheel_sha256": "5d8b9ab48a86cca3c8e25f7b12576c3005a142189af0c023b614b5ec42442a5d",
+    "version": "0.8.5",
+    "tag": "v0.8.5-test",
+    "published_at": "2026-12-21T04:47:59Z",
+    "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.8.5-test",
+    "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.8.5-test/orbit_node-0.8.5-py3-none-any.whl",
+    "wheel_sha256": "6363aa69d945019fa4b524e60af432b5aae54990ff3158563f2d607ccda34b32",
     "portable_command": "python -m orbit_portable_launcher --upgrade",
-    "manifest_signature": "F94Xto8rBLmmOkJggprVOCeA3TeIkE7J6FHjsJYoLIazXCDgNeV4Y52/SsgtpQNP2OwoPelyTtcEXxf9TyUinRZ/tppbP91x5SQ58IeZjd+SMIV3ikk0tswj02FNIn1O+LC9ozi6En6NOAO+v3GnPUXEbH6KcnrRTFFTub9hcDvbLvh1Y68JXXntanfH+6vgMYINodYpXy2Ri7Ddj8vKqlYoIxGdzlRbHKuNw1qgeVIpgaEeWRwusZt2vPMaw4liOXZ53ccdPk+H8BMWpwSt6F9FJ959BhHT+xfGRtEqisrqyP4FDlB3luABs/pGk7EMRsuQFbIin4FqtZjbWOVwcAVaYKJAywmGM5El4CKACskB47CfSRn9wStOOEqD3Di6D+wQTamlRxNDGem3jwGi3KwwylNzuNFn72ur3KdET815s6YwST9j6t052gt9PtGECOxCtXxO+b77ElLE5cAyua6NNmyU7Zttjlex/c8ucQxWsGNGK0JK6Nyv5sRZGA0I",
+    "manifest_signature": "U1A0l9xODvk+j38pIM9VLBA5m6RV0WYMSlUB/ukBHzx76UUqaWkRlyhvlgM92+IHXqVKb33CUQDBSask+kMwzAzxauStRn82LgryuYodhQio8zBthKQNNuiaiDW3qXEsa9qGwcdNBDa4y6m8Y1qzBMznPX1TvYRSaorS7U4CvvY6bsGF6oWTSBsXhsl4OgHKu4Jb6WOpACo+pM0Rj7s3ZkxSWtj3v8DUk0y6OjhJQm9XcJ0B+VCqrXbud8cCVnYD9ZQFQZI+ypkIFayziCvxz2MpL3wG5y+NtpX8DkF0S8BF5fVjR6Uy9gBzt2f1mJtSwEZ1wRT+O+XGm2sra+NNKDWZFziqT47q9HkV6GOHGnvZqoIzoEZy/B8eKvPO0kd2Ov/z4LMUZNdvh4J7SQbT+QhGToAsFDjGifqJq64jc4JqgUFXS1yc7CDJuLaJimEQUyTGdlc73xmtdsI4P9vMDrtJYvld5hjUx+ZyogU+752/ky2p7evmsl4UvL8tG1LK",
     "manifest_signature_algorithm": "rsa-sha256-pkcs1v15-v1"
 }
