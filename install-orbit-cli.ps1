@@ -45,6 +45,10 @@ if ($nodeTask -and -not $VerifyOnly) {
         throw "Could not stop the active Orbit Node before updating it."
     }
 }
+if (-not $VerifyOnly -and (Test-Path $nodeState)) {
+    & $python -c "from orbit_portable_launcher import stop_logged_tray_processes; stop_logged_tray_processes(r'$nodeState')"
+    Start-Sleep -Seconds 2
+}
 $temp = Join-Path ([IO.Path]::GetTempPath()) ("orbit-cli-" + [guid]::NewGuid().ToString("N"))
 New-Item -ItemType Directory $temp -Force | Out-Null
 $manifestPath = Join-Path $temp "latest-python.json"
@@ -126,7 +130,7 @@ foreach ($pythonTarget in $pythonTargets) {
     if ($pythonTarget -eq $python) {
         $arguments += "--user"
     }
-    $arguments += @("--upgrade", "--force-reinstall", $wheelPath)
+    $arguments += @("--upgrade", $wheelPath)
     & $pythonTarget @arguments
     if ($LASTEXITCODE -ne 0) { throw "Orbit installation failed for $pythonTarget." }
 }
