@@ -1,11 +1,11 @@
 {
-    "version": "0.8.22",
-    "tag": "v0.8.22-test",
-    "published_at": "2026-12-21T09:42:51Z",
-    "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.8.22-test",
-    "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.8.22-test/orbit_node-0.8.22-py3-none-any.whl",
-    "wheel_sha256": "f57ae9a043d818b99373a2d4c9e73d29a860d33f854646c0405e3e830be2c870",
+    "version": "0.8.23",
+    "tag": "v0.8.23-test",
+    "published_at": "2026-12-21T09:54:21Z",
+    "release": "https://github.com/Saurav-Chauhan/orbit-public/releases/tag/v0.8.23-test",
+    "wheel": "https://github.com/Saurav-Chauhan/orbit-public/releases/download/v0.8.23-test/orbit_node-0.8.23-py3-none-any.whl",
+    "wheel_sha256": "7a0f14f78c85e82b1a5a394003aa52331aaf9c65fde1c2798d1c2b47ef995947",
     "portable_command": "python -m orbit_portable_launcher --upgrade",
-    "manifest_signature": "xpbGhGaEdDbXBwDJQuZ1Bp3VrkjRIzbMOitPVdfYpOMICBZmjjU1xAa4zaLUs2XctqhqMeqrpqkxqmPZ0joqZcI0Acr4oMly0HH7QZeveQkS30EcYz90K17yoq+c8aMwcxFlB+uKtPedCdAJVgrdfo+mvHB5tYHT3DBrIlDxvgbL3qXxEEKO7VrmvMkhcyaJ0qS+oQaacOy7jrpG94uoqEr+hYb5i4jnwIw+VmNa69CbNV8xG+dbR0bhtoz940Ec4i+8cko92NAvZRIWZpN38KKx4rCpan2+GYAII7JiGHXrZvRW3B0OONeaOpOrnq81v1CXXx6zoVlQ5jUtC8um7oL+Zjp/eVhBWxpHPHnV1aue5Vg+cxATTzlTfpXM0AfvM8lhgqZHqeXO7fPWuCvzfT+e/943xDc82L0xnQqH6CWURbZ2tMl2qXWAsXzjTV5124pBFOBf6BXNCsg5PBiTUXYxa9Z/eZOYum3DwJXazRWrwUGTqM7Ov7apQ4UjQTID",
+    "manifest_signature": "LGKZ4JIMk6CFAQAPRrstRgjTcxle47Km9MlDO2Y1K90X4zsSjz3JsX6YthdfoZj9lxNhsH94q8D9TDKW9O0zj4AcdpeGgBHnI6vZXoKLTaczLiZ8z4y3sOEBqRnUwPGFi3iGHRp9JkUjfUohUianjCNU8TzYFUMv7UsuL7dnFyEE6m9bBJD3gg3wrmUs5p5SpalZiRDbI/ui9biEFks3K1p84/g5pAYoIHy+HNwsnSFWPi67ylpg2wNTOBHWEqVdafee/mUaGHLQP9OIr8aSjaC+Av+6egwDWv8TGsycre7YvYDjOpZob2DyWaFf7Wp80+//NjyNR4anUTXp2rXKF2XpSB4PlGNnp2iixj4x/GbXoLmUYfrfBEX5LdHAkQi6wyAp/LHY3qg8+gvDAfS8xu7X0VPUVe8gTnDp3eM2aMd+S0VtnlFfRxx7dDrFxK89oZBAL6HWeR0iQZWY1J9U/vwF0kc2KMYIpfuYDKb0DQBb4rvitaXhCVJa5gsVkrTR",
     "manifest_signature_algorithm": "rsa-sha256-pkcs1v15-v1"
 }
