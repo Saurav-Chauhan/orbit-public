@@ -12,7 +12,15 @@ $nodeTask = Get-ScheduledTask -TaskName "Orbit Node Portable" -ErrorAction Silen
 $nodeTaskPython = @(
     $nodeTask.Actions |
         ForEach-Object Execute |
-        Where-Object { $_ -and (Test-Path $_) -and [IO.Path]::GetFileName($_) -match '^python(\.exe)?$' } |
+        Where-Object { $_ -and (Test-Path $_) -and [IO.Path]::GetFileName($_) -match '^pythonw?(\.exe)?$' } |
+        ForEach-Object {
+            if ([IO.Path]::GetFileName($_) -match '^pythonw') {
+                Join-Path (Split-Path $_ -Parent) "python.exe"
+            } else {
+                $_
+            }
+        } |
+        Where-Object { Test-Path $_ } |
         Select-Object -Unique
 )
 if ($nodeTask -and -not $VerifyOnly) {
