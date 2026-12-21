@@ -132,6 +132,9 @@ foreach ($pythonTarget in $pythonTargets) {
 }
 } finally {
     Remove-Item $temp -Recurse -Force -ErrorAction SilentlyContinue
+    if (-not $VerifyOnly -and (Test-Path $nodeState)) {
+        & $python -c "from orbit_node.state import State; import sys,time; State(sys.argv[1]).ensure_sequence(int(time.time()))" $nodeState
+    }
     if ($nodeTask -and -not $VerifyOnly) {
         Start-ScheduledTask -TaskName $nodeTask.TaskName -ErrorAction Stop
     } elseif ($manualNode -and -not $VerifyOnly) {
