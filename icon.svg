@@ -1,10 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
-  <title id="title">Orbit</title>
-  <rect width="64" height="64" rx="16" fill="#102b2a"/>
-  <g transform="translate(8 8)" fill="none" stroke="#dfff68" stroke-width="4.5">
-    <circle cx="24" cy="24" r="18" stroke-dasharray="82 31" transform="rotate(-32 24 24)"/>
-    <ellipse cx="24" cy="24" rx="13.5" ry="5.5" stroke-width="3.5" transform="rotate(-32 24 24)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="satin" gradientUnits="userSpaceOnUse" x1="-292" y1="-50" x2="149" y2="77">
+      <stop offset="0" stop-color="#b05208"/><stop offset=".12" stop-color="#ffcc49"/>
+      <stop offset=".26" stop-color="#ffe68c"/><stop offset=".34" stop-color="#fff5bc"/>
+      <stop offset=".51" stop-color="#ffcc49"/><stop offset=".68" stop-color="#f89e19"/>
+      <stop offset=".87" stop-color="#b05208"/><stop offset="1" stop-color="#f89e19"/>
+    </linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="-190" y1="125" x2="-117" y2="-104">
+      <stop offset="0" stop-color="#b05208"/><stop offset=".22" stop-color="#f89e19"/>
+      <stop offset=".45" stop-color="#ffcc49"/><stop offset=".7" stop-color="#fff5bc"/>
+      <stop offset="1" stop-color="#f89e19"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx=".45" cy=".37" r=".64">
+      <stop offset="0" stop-color="#ffffee"/><stop offset=".61" stop-color="#ffffee"/>
+      <stop offset=".94" stop-color="#ffe68c"/><stop offset="1" stop-color="#ffcc49"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="#080503"/>
+  <g transform="translate(256 256) scale(.64) rotate(-32)" fill="url(#satin)" stroke="#ffe68c"
+    stroke-width="1.1" stroke-opacity=".72" stroke-linejoin="round">
+    <g transform="rotate(180)">
+      <path d="M160-68C-22-145-308-86-308 12C-308 103-168 150-28 104C90 65 232 28 232-8C232 13 83 58-45 70C-152 80-232 51-232 8C-232-75-34-133 160-68Z"/>
+      <path d="M-308 12C-308 103-168 150-28 104C90 65 232 28 232-8C232 19 78 56-31 89C-169 131-307 95-308 12Z" fill="url(#fold)" stroke="none" opacity=".85"/>
+    </g>
+    <path d="M176-62C-3-151-316-91-316 12C-316 107-167 152-28 104C84 65 232 28 232-8C232 13 83 58-45 70C-152 80-232 51-232 8C-232-79-30-135 176-62Z"/>
+    <path d="M-316 12C-316 107-167 152-28 104C84 65 232 28 232-8C232 19 78 56-31 89C-169 131-307 95-316 12Z" fill="url(#fold)" stroke="none" opacity=".85"/>
+    <circle cx="232" cy="-8" r="21.5" fill="url(#pearl)" stroke="#fff5bc" stroke-width="1.2"/>
+    <path d="M0-17.5C1.9-5 4-2 15 0C4 2 1.9 5 0 17.5C-1.9 5-4 2-15 0C-4-2-1.9-5 0-17.5Z"
+      fill="#fff5bc" stroke="none" transform="translate(-22 -30) rotate(32)"/>
   </g>
-  <circle cx="32" cy="32" r="4.5" fill="#dfff68"/>
-  <circle cx="48" cy="23" r="4.5" fill="#dfff68"/>
 </svg>
