@@ -8,6 +8,9 @@ param(
 
 $ErrorActionPreference = "Stop"
 $python = (Get-Command python -ErrorAction Stop).Source
+$nodeState = Join-Path $env:LOCALAPPDATA "Orbit\Node-Portable"
+$nodeConfig = Join-Path $nodeState "config.json"
+$manualNode = $null
 $nodeTask = Get-ScheduledTask -TaskName "Orbit Node Portable" -ErrorAction SilentlyContinue
 $nodeTaskPython = @(
     $nodeTask.Actions |
@@ -25,6 +28,22 @@ $nodeTaskPython = @(
 )
 if ($nodeTask -and -not $VerifyOnly) {
     Stop-ScheduledTask -TaskName $nodeTask.TaskName -ErrorAction SilentlyContinue
+} elseif (-not $VerifyOnly -and (Test-Path $nodeConfig)) {
+    try {
+        $config = Get-Content $nodeConfig -Raw | ConvertFrom-Json
+        $role = [string]$config.node.role
+        $manualNode = @{
+            id = [string]$config.node.id
+            profile = if ($role -eq "vscode") { "vscode-adapter" } elseif ($role -eq "development") {
+                "development-hub"
+            } else {
+                "personal"
+            }
+        }
+        & $python -c "from orbit_portable_launcher import stop_logged_tray_processes; stop_logged_tray_processes(r'$nodeState')"
+    } catch {
+        throw "Could not stop the active Orbit Node before updating it."
+    }
 }
 $temp = Join-Path ([IO.Path]::GetTempPath()) ("orbit-cli-" + [guid]::NewGuid().ToString("N"))
 New-Item -ItemType Directory $temp -Force | Out-Null
@@ -115,6 +134,13 @@ foreach ($pythonTarget in $pythonTargets) {
     Remove-Item $temp -Recurse -Force -ErrorAction SilentlyContinue
     if ($nodeTask -and -not $VerifyOnly) {
         Start-ScheduledTask -TaskName $nodeTask.TaskName -ErrorAction Stop
+    } elseif ($manualNode -and -not $VerifyOnly) {
+        & $python -m orbit_portable_launcher `
+            --state-dir $nodeState --start `
+            --profile $manualNode.profile --node-id $manualNode.id
+        if ($LASTEXITCODE -ne 0) {
+            throw "Orbit Node could not restart after the update."
+        }
     }
 }
 
@@ -183,7 +209,7 @@ if ($DesktopShortcut) {
     $shortcut.Save()
 }
 
-if ($nodeTask -and -not $VerifyOnly) {
+if (($nodeTask -or $manualNode) -and -not $VerifyOnly) {
     Write-Host "Orbit Node restarted with the same verified wheel."
 }
 Write-Host "Orbit installed. Open Start Menu > Orbit Chat."
