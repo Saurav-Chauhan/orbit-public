@@ -8,6 +8,16 @@ param(
 
 $ErrorActionPreference = "Stop"
 $python = (Get-Command python -ErrorAction Stop).Source
+$nodeTask = Get-ScheduledTask -TaskName "Orbit Node Portable" -ErrorAction SilentlyContinue
+$nodeTaskPython = @(
+    $nodeTask.Actions |
+        ForEach-Object Execute |
+        Where-Object { $_ -and (Test-Path $_) -and [IO.Path]::GetFileName($_) -match '^python(\.exe)?$' } |
+        Select-Object -Unique
+)
+if ($nodeTask -and -not $VerifyOnly) {
+    Stop-ScheduledTask -TaskName $nodeTask.TaskName -ErrorAction SilentlyContinue
+}
 $temp = Join-Path ([IO.Path]::GetTempPath()) ("orbit-cli-" + [guid]::NewGuid().ToString("N"))
 New-Item -ItemType Directory $temp -Force | Out-Null
 $manifestPath = Join-Path $temp "latest-python.json"
@@ -83,13 +93,21 @@ print(json.dumps({"wheel": wheel, "sha256": sha256}, separators=(",", ":")))
         Write-Host "Verified Orbit updater manifest and wheel $($actualSha256)."
         return
     }
-$arguments = @(
-    "-m", "pip", "install", "--user", "--upgrade", "--force-reinstall", $wheelPath
-)
-& $python @arguments
-if ($LASTEXITCODE -ne 0) { throw "Orbit CLI installation failed." }
+$pythonTargets = @($nodeTaskPython) + @($python) | Select-Object -Unique
+foreach ($pythonTarget in $pythonTargets) {
+    $arguments = @("-m", "pip", "install")
+    if ($pythonTarget -eq $python) {
+        $arguments += "--user"
+    }
+    $arguments += @("--upgrade", "--force-reinstall", $wheelPath)
+    & $pythonTarget @arguments
+    if ($LASTEXITCODE -ne 0) { throw "Orbit installation failed for $pythonTarget." }
+}
 } finally {
     Remove-Item $temp -Recurse -Force -ErrorAction SilentlyContinue
+    if ($nodeTask -and -not $VerifyOnly) {
+        Start-ScheduledTask -TaskName $nodeTask.TaskName -ErrorAction Stop
+    }
 }
 
 $scripts = $null
@@ -157,5 +175,8 @@ if ($DesktopShortcut) {
     $shortcut.Save()
 }
 
+if ($nodeTask -and -not $VerifyOnly) {
+    Write-Host "Orbit Node restarted with the same verified wheel."
+}
 Write-Host "Orbit installed. Open Start Menu > Orbit Chat."
 Write-Host "You can also reopen PowerShell and run: orbit$($userArg)"
